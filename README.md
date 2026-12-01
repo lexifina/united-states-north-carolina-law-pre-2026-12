@@ -1,3 +1,5 @@
+> **Moved:** this history continues, merged with its regulations, session-laws and constitution companions, at [lexifina/united-states-north-carolina-law](https://github.com/lexifina/united-states-north-carolina-law). This copy is archived and kept for existing forks.
+
 # North Carolina: law history in git
 
 <picture>
